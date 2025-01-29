@@ -37,9 +37,12 @@
 * [Stellar Tutorial](https://medium.com/hackernoon/exploring-stellar-lumens-development-tutorial-cdf6d09a0e87)
 * [Stellar Javascript REACT Tutorial](https://dev.to/clickpesa/create-a-react-app-that-uses-stellar-blockchain-to-send-and-receive-funds-4lm8)
 * [Stellar Javascript top 10 examples](https://www.clouddefense.ai/code/javascript/example/stellar-sdk)
-* [Stellar Tutorial with examples](https://dev.to/suleiman_alhajimohammed_/creating-and-sending-transactions-with-stellars-javascript-sdk-1mla)
-
-
+* [Stellar Tutorial with example](https://dev.to/suleiman_alhajimohammed_/creating-and-sending-transactions-with-stellars-javascript-sdk-1mla)
+* [Stellar Tutorial create transaction](https://gist.github.com/irisli/71f04f472475201159e7)
+* [Stellar Tutorial Javascript - Build a Payment App](https://developers.stellar.org/docs/category/build-a-payment-app-with-the-js-sdk)
+* [Stellar Examples](https://docs.stellarcn.org/js-stellar-sdk/reference/examples.html)
+* [Stellar YouTube Tutorial](https://www.youtube.com/watch?v=Gv_myIJlnT4)
+)
 
 === 2.1 Smart Contract Development ===
 * [Solidity](https://soliditylang.org/)
