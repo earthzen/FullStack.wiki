@@ -29,6 +29,18 @@
 
 == 2. Crypto Stack ==
 
+=== 2.1 API ===
+* [Stellar](https://lab.stellar.org/)
+* [Stellar YouTube Tutorial](https://www.youtube.com/watch?v=04kAuZWhP2w)
+* [Stellar Tutorial](https://medium.com/hackernoon/exploring-stellar-lumens-development-tutorial-cdf6d09a0e87)
+* [Stellar React App Tutorial](https://www.reddit.com/r/Stellar/comments/80xoz8/first_proper_development_tutorial_for_stellar/)
+* [Stellar Tutorial](https://medium.com/hackernoon/exploring-stellar-lumens-development-tutorial-cdf6d09a0e87)
+* [Stellar Javascript REACT Tutorial](https://dev.to/clickpesa/create-a-react-app-that-uses-stellar-blockchain-to-send-and-receive-funds-4lm8)
+* [Stellar Javascript top 10 examples](https://www.clouddefense.ai/code/javascript/example/stellar-sdk)
+* [Stellar Tutorial with examples](https://dev.to/suleiman_alhajimohammed_/creating-and-sending-transactions-with-stellars-javascript-sdk-1mla)
+
+
+
 === 2.1 Smart Contract Development ===
 * [Solidity](https://soliditylang.org/)
 * [Ethereum (Solidity and Web3.js)](https://ethereum.org/en/developers/)
